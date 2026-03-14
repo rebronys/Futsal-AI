@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>풋살구장 AI 인증 솔루션</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- ✅ [추가됨] Daum 우편번호 서비스 스크립트 -->
+    <script src="//t1.daumcdn.net/mapjsapi/bundle/postcode/prod/postcode.v2.js"></script>
+
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              ios: { bg: '#000000', card: '#1C1C1E', input: '#2C2C2E', primary: '#30D158' }
+            },
+            fontFamily: { sans: ['-apple-system', 'BlinkMacSystemFont', 'San Francisco', 'sans-serif'] }
+          }
+        }
+      }
+    </script>
+    <style>
+      body { background-color: #000000; color: white; }
+      ::-webkit-scrollbar { width: 0px; background: transparent; }
+      select {
+        -webkit-appearance: none;
+        background-image: url("data:image/svg+xml;charset=UTF-8,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3e%3cpolyline points='6 9 12 15 18 9'%3e%3c/polyline%3e%3c/svg%3e");
+        background-repeat: no-repeat;
+        background-position: right 1rem center;
+        background-size: 1.2em;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
